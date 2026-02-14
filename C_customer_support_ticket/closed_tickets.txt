@@ -1,0 +1,11 @@
+TICKET 001
+Customer Issue: Cannot reset my password.
+Resolution: Guided the customer through password reset using the "Forgot Password" link. Issue resolved.
+
+TICKET 002
+Customer Issue: App crashes when uploading a photo.
+Resolution: Instructed the customer to update the app to the latest version. Verified app stability after update.
+
+TICKET 003
+Customer Issue: Billing shows incorrect amount for last month.
+Resolution: Checked the billing history, corrected an internal system error, and issued a refund.

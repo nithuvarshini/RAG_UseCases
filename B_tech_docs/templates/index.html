@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech documents KB Chatbot</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="title">
+        <h1>Tech Douments KB Chatbot 🤖</h1>
+        <p class="subtitle">Backend: Python (Flask) · Model: <span class="pill">{{ model }}</span> · No API key</p>
+      </div>
+      <div class="actions">
+        <button class="btn secondary" id="btnClear" title="Clear chat">Clear</button>
+      </div>
+    </header>
+
+    <main class="chat" id="chatBox" aria-label="Chat messages"></main>
+
+    <footer class="composer">
+      <input
+        id="userInput"
+        type="text"
+        placeholder="Type your question (e.g., 'Remote work policy 2026')"
+        autocomplete="off"
+      />
+      <button class="btn primary" id="btnSend">Send</button>
+    </footer>
+
+    <section class="hint">
+      <details>
+        <summary>Setup hint</summary>
+        <pre>1) Install Ollama
+2) Run: ollama pull phi3:latest
+3) Run: ollama serve
+4) Start Flask: python main.py
+5) Open: http://127.0.0.1:5000</pre>
+      </details>
+    </section>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

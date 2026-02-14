@@ -1,0 +1,14 @@
+SECTION 1: Force Majeure Clause
+Keywords: termination, force majeure, contract
+Clause:
+If a party is unable to perform its obligations due to events beyond its control such as natural disasters, wars, or government actions, this agreement may be terminated without liability.
+
+SECTION 2: Confidentiality Clause
+Keywords: confidentiality, NDA, sensitive
+Clause:
+All parties agree to maintain confidentiality of proprietary information for the duration of the contract and three years thereafter.
+
+SECTION 3: Payment Terms
+Keywords: payment, invoice, fee
+Clause:
+Invoices shall be paid within 30 days of receipt. Late payments incur a 5% monthly interest.

@@ -1,0 +1,66 @@
+COMPANY EMPLOYEE HANDBOOK 2026
+Company: NexaTech Solutions Pvt Ltd
+
+SECTION 1: Work Hours Policy
+
+NexaTech Solutions operates on a standard five-day work week from Monday to Friday. The official working hours are from 9:00 AM to 6:00 PM IST, including a one-hour lunch break between 1:00 PM and 2:00 PM. Employees are expected to log a minimum of 8 productive hours per day.
+
+Flexible timing is permitted between 8:00 AM and 10:00 AM for login, provided employees complete their required 8 working hours. Core collaboration hours are between 11:00 AM and 4:00 PM, during which employees must be available for meetings and internal discussions.
+
+Repeated late logins beyond three occurrences per month without prior approval may result in a performance notice.
+
+SECTION 2: Remote Work Policy 2026
+
+As of January 2026, NexaTech follows a hybrid work model. Employees are required to work from the office at least two days per week. The remaining days may be completed remotely.
+
+Employees requesting full remote status must obtain approval from both their Reporting Manager and the HR Department. Remote employees must ensure a stable internet connection and maintain availability during core collaboration hours.
+
+Remote work is not permitted during the probation period unless explicitly approved by the HR Head.
+
+SECTION 3: Leave and Vacation Policy
+
+Employees are entitled to 18 days of paid annual leave per calendar year. Unused leave may be carried forward up to a maximum of 10 days into the next year.
+
+Sick leave entitlement is 10 days per year and does not require prior approval; however, medical documentation is required for absences exceeding three consecutive days.
+
+Casual leave is limited to 6 days per year and must be applied at least 48 hours in advance unless in emergency situations.
+
+SECTION 4: IT & Security Guidelines
+
+All employees must use company-issued devices for official work. Installation of unauthorized software is strictly prohibited.
+
+Multi-factor authentication (MFA) is mandatory for accessing internal systems. Sharing passwords with colleagues is considered a severe security violation.
+
+Employees must immediately report any suspected phishing attempts, data breaches, or suspicious emails to the IT Security Team within 2 hours of detection.
+
+SECTION 5: Code of Conduct
+
+NexaTech maintains a zero-tolerance policy towards workplace harassment, discrimination, or unethical conduct.
+
+Employees must maintain professional behavior in both physical and virtual environments. Offensive language, bullying, or public defamation of colleagues may result in disciplinary action.
+
+Conflicts of interest must be disclosed to the HR Department in writing.
+
+SECTION 6: Expense Reimbursement Policy
+
+Business-related travel expenses will be reimbursed upon submission of valid invoices within 15 days of travel completion.
+
+Meal reimbursement during official travel is capped at ₹1,200 per day.
+
+Personal expenses, luxury upgrades, and non-business-related costs will not be reimbursed under any circumstances.
+
+SECTION 7: Performance Evaluation Policy
+
+Employee performance is evaluated bi-annually in June and December.
+
+Key evaluation criteria include project delivery timelines, collaboration effectiveness, technical contribution, and professional behavior.
+
+Employees receiving two consecutive “Needs Improvement” ratings may be placed under a Performance Improvement Plan (PIP) for 60 days.
+
+SECTION 8: Termination & Exit Policy
+
+Employees must serve a 60-day notice period before voluntary resignation unless waived by management.
+
+During termination, employees must return all company assets, including laptops, ID cards, and access tokens.
+
+Final settlement, including pending salary and leave encashment, will be processed within 30 days after the last working day.
